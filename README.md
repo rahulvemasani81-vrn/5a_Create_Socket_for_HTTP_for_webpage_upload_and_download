@@ -16,7 +16,7 @@ To write a PYTHON program for socket for HTTP for web page upload and download
 6.Stop the program
 <BR>
 ## Program 
-##client
+## client
 
 import socket
 import webbrowser
@@ -38,10 +38,8 @@ while True:
 
     data += part
 
-# Remove HTTP headers
 webpage = data.split(b"\r\n\r\n", 1)[1]
 
-# Save downloaded webpage
 filename = "download.html"
 
 with open(filename, "wb") as f:
@@ -50,7 +48,6 @@ with open(filename, "wb") as f:
 print("Webpage downloaded successfully!")
 print("Saved as download.html")
 
-# Open webpage automatically
 filepath = os.path.abspath(filename)
 webbrowser.open("file://" + filepath)
 
